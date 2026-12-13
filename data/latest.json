@@ -1,0 +1,1 @@
+{"retrieved_at":null,"source_dates":{"treasury":null,"ecb":null},"sources":{"treasury":"https://home.treasury.gov/treasury-daily-interest-rate-xml-feed","ecb":"https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml"},"groups":{"forex":[],"treasury":[]}}
