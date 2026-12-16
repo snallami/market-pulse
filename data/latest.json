@@ -1,7 +1,7 @@
 {
-  "retrieved_at": "2026-12-15T14:36:53-05:00",
+  "retrieved_at": "2026-12-16T06:46:43-05:00",
   "source_dates": {
-    "treasury": "2026-12-14",
+    "treasury": "2026-12-15",
     "ecb": "2026-12-15"
   },
   "sources": {
@@ -36,20 +36,20 @@
       {
         "name": "3-Month Treasury",
         "last": "4.390",
-        "change": "+0.020",
-        "change_percent": "+0.46%",
+        "change": "+0.000",
+        "change_percent": "+0.00%",
         "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
       },
       {
         "name": "5-Year Treasury",
-        "last": "4.700",
-        "change": "-0.030",
-        "change_percent": "-0.63%",
+        "last": "4.660",
+        "change": "-0.040",
+        "change_percent": "-0.85%",
         "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
       },
       {
         "name": "10-Year Treasury",
-        "last": "4.860",
+        "last": "4.840",
         "change": "-0.020",
         "change_percent": "-0.41%",
         "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
@@ -57,8 +57,8 @@
       {
         "name": "30-Year Treasury",
         "last": "5.240",
-        "change": "-0.020",
-        "change_percent": "-0.38%",
+        "change": "+0.000",
+        "change_percent": "+0.00%",
         "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
       }
     ]
