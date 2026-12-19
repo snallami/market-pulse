@@ -1,8 +1,8 @@
 {
-  "retrieved_at": "2026-12-18T00:29:41-05:00",
+  "retrieved_at": "2026-12-19T00:20:44-05:00",
   "source_dates": {
-    "treasury": "2026-12-17",
-    "ecb": "2026-12-17"
+    "treasury": "2026-12-18",
+    "ecb": "2026-12-18"
   },
   "sources": {
     "treasury": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
@@ -12,53 +12,53 @@
     "forex": [
       {
         "name": "EUR/USD",
-        "last": "1.0711",
-        "change": "+0.0007",
-        "change_percent": "+0.07%",
+        "last": "1.0704",
+        "change": "-0.0007",
+        "change_percent": "-0.07%",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR"
       },
       {
         "name": "USD/JPY",
-        "last": "161.19",
-        "change": "-0.82",
-        "change_percent": "-0.51%",
+        "last": "161.50",
+        "change": "+0.31",
+        "change_percent": "+0.19%",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR"
       },
       {
         "name": "GBP/USD",
-        "last": "1.2774",
-        "change": "+0.0014",
-        "change_percent": "+0.11%",
+        "last": "1.2796",
+        "change": "+0.0022",
+        "change_percent": "+0.17%",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR"
       }
     ],
     "treasury": [
       {
         "name": "3-Month Treasury",
-        "last": "4.400",
-        "change": "+0.010",
-        "change_percent": "+0.23%",
+        "last": "4.420",
+        "change": "+0.020",
+        "change_percent": "+0.45%",
         "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
       },
       {
         "name": "5-Year Treasury",
         "last": "4.820",
-        "change": "+0.090",
-        "change_percent": "+1.90%",
+        "change": "+0.000",
+        "change_percent": "+0.00%",
         "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
       },
       {
         "name": "10-Year Treasury",
-        "last": "4.990",
-        "change": "+0.090",
-        "change_percent": "+1.84%",
+        "last": "4.980",
+        "change": "-0.010",
+        "change_percent": "-0.20%",
         "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
       },
       {
         "name": "30-Year Treasury",
-        "last": "5.380",
-        "change": "+0.080",
-        "change_percent": "+1.51%",
+        "last": "5.370",
+        "change": "-0.010",
+        "change_percent": "-0.19%",
         "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
       }
     ]
