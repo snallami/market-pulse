@@ -1,0 +1,66 @@
+{
+  "retrieved_at": "2026-12-23T01:08:16-05:00",
+  "source_dates": {
+    "treasury": "2026-12-22",
+    "ecb": "2026-12-22"
+  },
+  "sources": {
+    "treasury": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+    "ecb": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml"
+  },
+  "groups": {
+    "forex": [
+      {
+        "name": "EUR/USD",
+        "last": "1.0690",
+        "change": "-0.0017",
+        "change_percent": "-0.16%",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR"
+      },
+      {
+        "name": "USD/JPY",
+        "last": "161.68",
+        "change": "+0.06",
+        "change_percent": "+0.04%",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR"
+      },
+      {
+        "name": "GBP/USD",
+        "last": "1.2786",
+        "change": "+0.0000",
+        "change_percent": "+0.00%",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR"
+      }
+    ],
+    "treasury": [
+      {
+        "name": "3-Month Treasury",
+        "last": "4.450",
+        "change": "+0.000",
+        "change_percent": "+0.00%",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+      },
+      {
+        "name": "5-Year Treasury",
+        "last": "4.860",
+        "change": "+0.000",
+        "change_percent": "+0.00%",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+      },
+      {
+        "name": "10-Year Treasury",
+        "last": "5.020",
+        "change": "+0.000",
+        "change_percent": "+0.00%",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+      },
+      {
+        "name": "30-Year Treasury",
+        "last": "5.410",
+        "change": "+0.000",
+        "change_percent": "+0.00%",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+      }
+    ]
+  }
+}
